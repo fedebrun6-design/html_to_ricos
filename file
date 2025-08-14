@@ -1,0 +1,4 @@
+git clone https://github.com/yourusername/html-to-ricos-api.git
+cd html-to-ricos-api
+npm install
+npm run dev
